@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A short technical article about semantic HTML and accessibility, by Alex Morgan.">
+  <title>Semantic HTML & Accessibility — Alex Morgan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="styles.css">
+  <style>
+    .article-layout { display: grid; gap: 2rem; }
+    .article-body { max-width: 760px; }
+    .article-body h2 { margin-top: 2rem; }
+    .article-body h3 { margin-top: 1.5rem; }
+    .article-body p, .article-body li { color: var(--color-muted); }
+    .article-body code { padding: .1rem .35rem; border-radius: .3rem; background: var(--color-primary-light); color: var(--color-primary-dark); font-size: .9em; }
+    .article-aside { align-self: start; padding: 1.25rem; border-radius: var(--radius-lg); background: var(--color-primary-light); }
+    @media (min-width: 900px) { .article-layout { grid-template-columns: minmax(0, 2fr) minmax(220px, .8fr); align-items: start; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Alex Morgan home"><span class="brand-mark" aria-hidden="true">A</span> Alex Morgan</a><input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation"><label class="nav-toggle-label" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label><nav class="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a class="nav-cta" href="contact.html">Let's talk</a></li></ul></nav></div></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><span class="eyebrow">Web foundations · 6 min read</span><h1>Semantic HTML &amp; Accessibility</h1><p>Why meaningful markup makes the web easier to understand, navigate, and use—for everyone.</p></div></section>
+    <section class="section"><div class="container article-layout">
+      <article class="article-body">
+        <p class="lead">The web is used in countless ways: with a mouse, a keyboard, a screen reader, voice control, a magnifier, or a combination of tools. Semantic HTML gives browsers and assistive technologies a shared, meaningful structure to work with.</p>
+        <h2>What does semantic HTML mean?</h2>
+        <p>HTML is semantic when its elements communicate the purpose of their content. A <code>&lt;nav&gt;</code> element identifies navigation, an <code>&lt;article&gt;</code> describes a self-contained piece of content, and a <code>&lt;button&gt;</code> represents an action. These elements provide meaning beyond appearance.</p>
+        <p>It can be tempting to choose elements only for their default visual style. But a <code>&lt;div&gt;</code> that looks like a button is still just a generic container: it does not automatically work with a keyboard or announce itself as a button to assistive technology.</p>
+        <h2>Structure helps people move around</h2>
+        <p>Semantic landmarks such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> help people quickly locate important regions. A clear heading hierarchy lets readers scan a page and jump between sections. Headings should follow the structure of the content, rather than being chosen only for their size.</p>
+        <p>Forms also benefit from explicit structure. Connect every input to a visible <code>&lt;label&gt;</code>, use the correct input type, and explain which fields are required. Placeholder text is not a replacement for a label because it disappears as someone types and may be difficult to read.</p>
+        <h2>Accessibility is part of good HTML</h2>
+        <p>Accessible markup improves usability for people with disabilities and often makes interfaces better for everyone. A properly labeled button is easier to understand. Descriptive links make sense out of context. A logical document structure remains useful when styles fail or content is read aloud.</p>
+        <h3>Useful habits to build</h3>
+        <ul><li>Use native HTML elements for their intended purpose.</li><li>Give images meaningful alternative text—or empty alt text when they are decorative.</li><li>Ensure interactive controls are keyboard accessible and visibly focused.</li><li>Write link text that describes its destination or action.</li><li>Use headings in a logical order and keep page landmarks clear.</li><li>Test with a keyboard and, when possible, assistive technology.</li></ul>
+        <h2>Semantic HTML is a strong start, not the finish</h2>
+        <p>HTML provides the foundation, but accessibility is an ongoing practice. Check color contrast, support zoom and small screens, provide clear error messages, and listen to feedback from people who use your product. Start with semantic HTML, then keep testing and improving.</p>
+        <p><strong>In short:</strong> choose elements for meaning first, then style them to match the design. That small decision helps create a web that is more understandable and more inclusive.</p>
+      </article>
+      <aside class="article-aside"><h2>In this article</h2><ul><li><a href="#main">Semantic structure</a></li><li>Landmarks and headings</li><li>Accessible forms</li><li>Everyday habits</li></ul><p class="small">Written for Week 1, Task 2.5. Updated as part of this portfolio project.</p></aside>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">A</span> Alex Morgan</a><p>Thoughtful design and friendly code for a more human web.</p><div class="social-links" aria-label="Social media"><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a><a href="https://github.com/" aria-label="GitHub">GH</a><a href="https://www.instagram.com/" aria-label="Instagram">IG</a></div></div><div class="footer-column"><h2>Explore</h2><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-column"><h2>Say hello</h2><ul class="footer-links"><li><a href="mailto:hello@alexmorgan.design">hello@alexmorgan.design</a></li><li><span>Available for select projects</span></li></ul></div><div class="footer-column"><h2>Keep exploring</h2><ul class="footer-links"><li><a href="box-model-practice.html">CSS practice lab</a></li><li><a href="semantic-html-accessibility.html">Accessibility article</a></li></ul></div></div><div class="footer-bottom"><span>© 2025 Alex Morgan. Made with care.</span><span>Designed for everyone, everywhere.</span></div></div></footer>
+</body>
+</html>
